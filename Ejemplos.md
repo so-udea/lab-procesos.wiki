@@ -10,8 +10,7 @@ Hacer un programa que despliegue el PID de un proceso. Adicionalmente el program
 
 **Solución**: En la siguiente figura se muestra la jerarquía de procesos simplificada. 
 
-
-Poner figura
+![fig_ex1_jer](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex1_fam.png?raw=true)
 
 A continuación se muestra el código asociado:
 
