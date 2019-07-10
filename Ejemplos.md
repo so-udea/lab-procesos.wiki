@@ -49,7 +49,7 @@ En la siguiente figura, se muestra el comportamiento de los procesos tras la lla
 
 ![fig_ex2_calls](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex2_calls.png?raw=true)
 
-Finalmente, a continuación se muestra el código asociado:
+Finalmente, a continuación se muestra el código [example2.c](https://github.com/so-udea/lab-procesos/blob/master/codigo/example2.c) asociado:
 
 ```
 
@@ -104,7 +104,7 @@ En la siguiente figura, se muestra el comportamiento de los procesos tras la lla
 
 ![fig_ex3_calls](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex3_calls.png?raw=true)
 
-Finalmente, a continuación se muestra el código asociado:
+Finalmente, a continuación se muestra el código [example3.c](https://github.com/so-udea/lab-procesos/blob/master/codigo/example3.c) asociado:
 
 ```C
 
@@ -176,7 +176,7 @@ En la siguiente figura, se muestra el comportamiento de los procesos tras la lla
 
 Finalmente, a continuación se muestran los códigos asociados al padre y al hijo.
 
-**Código del proceso padre**
+**Código del proceso padre**: [example4_p.c](https://github.com/so-udea/lab-procesos/blob/master/codigo/example4_p.c)
 
 ```
 
@@ -209,7 +209,7 @@ int main (void){
 }
 ```
 
-**Código del proceso hijo**
+**Código del proceso hijo**: [example4_h.c](https://github.com/so-udea/lab-procesos/blob/master/codigo/example4_h.c)
 
 ```C
 #include <stdio.h>
