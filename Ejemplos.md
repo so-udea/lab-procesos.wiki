@@ -232,5 +232,3 @@ int main (void){
   return 0;
 }
 ```
-
-Tomado de: https://docs.google.com/document/d/1PUFHytTmvH3coZrD5KEhvLmvlfA1GVFFfFyiwbVpoKo/edit#
