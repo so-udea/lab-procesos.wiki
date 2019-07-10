@@ -12,7 +12,7 @@ Hacer un programa que despliegue el PID de un proceso. Adicionalmente el program
 
 ![fig_ex1_jer](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex1_fam.png?raw=true)
 
-A continuación se muestra el código asociado:
+A continuación se muestra el código [example1.c](https://github.com/so-udea/lab-procesos/blob/master/codigo/example1.c) asociado:
 
 ```C
 
@@ -43,11 +43,11 @@ Hacer un programa que genere dos procesos. Por un lado el proceso padre, el cual
 
 **Solución**: En la siguiente figura se muestra la jerarquía de procesos simplificada. 
 
-Poner figura
+![fig_ex2_jer](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex2_fam.png?raw=true)
 
 En la siguiente figura, se muestra el comportamiento de los procesos tras la llamada fork:
 
-Poner figura
+![fig_ex2_calls](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex2_calls.png?raw=true)
 
 Finalmente, a continuación se muestra el código asociado:
 
@@ -98,12 +98,11 @@ Hacer un programa que genere dos procesos. Por un lado el proceso padre, el cual
 
 **Solución**: En la siguiente figura se muestra la jerarquía de procesos simplificada. 
 
-
-Poner figura
+![fig_ex3_jer](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex3_fam.png?raw=true)
 
 En la siguiente figura, se muestra el comportamiento de los procesos tras la llamadas fork y wait:
 
-Poner figura
+![fig_ex3_calls](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex3_calls.png?raw=true)
 
 Finalmente, a continuación se muestra el código asociado:
 
@@ -169,11 +168,11 @@ Hacer un programa que genere dos procesos, sin embargo cada uno de estos tendrá
 
 **Solución**: En la siguiente figura se muestra la jerarquía de procesos simplificada. 
 
-Poner figura
+![fig_ex4_jer](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex4_fam.png?raw=true)
 
 En la siguiente figura, se muestra el comportamiento de los procesos tras la llamadas fork y wait:
 
-Poner figura
+![fig_ex4_calls](https://github.com/so-udea/lab-procesos/blob/master/imagenes/ex4_calls.png?raw=true)
 
 Finalmente, a continuación se muestran los códigos asociados al padre y al hijo.
 
