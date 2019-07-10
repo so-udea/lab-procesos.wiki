@@ -3,7 +3,7 @@
 2. Interctuar con las llamadas fork, exec y wait.
 
 ## Resumen
-En la siguiente sección a modo de repaso se mostrarán 4 ejemplos sencillos que abordan los principales conceptos básicos necesarios para el desarrollo de la práctica. Estos ejemplos se encuentran disponibles en el siguiente [enlace](https://github.com/repos-SO-UdeA/lab7/tree/master/shell/recursos/ejemplos).
+En la siguiente sección a modo de repaso se mostrarán 4 ejemplos sencillos que abordan los principales conceptos básicos necesarios para el desarrollo de la práctica. Estos ejemplos se encuentran disponibles en el siguiente [enlace](./codigo).
 
 ### Ejemplo 1:
 Hacer un programa que despliegue el PID de un proceso. Adicionalmente el programa deberá aumentar cada segundo una variable en el rango 0 a 2. 
