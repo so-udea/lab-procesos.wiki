@@ -1,16 +1,29 @@
-Leer interlude: Process API 
-http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf
-https://github.com/remzi-arpacidusseau/ostep-code/tree/master/cpu-api
+# Prerequisitos para abordar el laboratorio #
 
-Material de C:
-intro_C_basico.ipynb: https://github.com/repos-SO-UdeA/laboratorios/blob/master/lab1/teoria/parte1/intro_C_basico.ipynb
-ptr_arrays.ipynb: https://github.com/repos-SO-UdeA/lab2/blob/master/teoria/ptr_arrays.ipynb 
+## Objetivos ##
+1. Comprender el concepto y uso de apuntadores.
+2. Comprender la diferencia entre llamadas a funciones por referencia y valor.
+3. Aplicar los conceptos anteriormente adquiridos para comprender los aspectos basicos del API poxis de procesos.
 
 
-https://github.com/repos-SO-UdeA/lab3
-ptr_arrays.ipynb: https://github.com/repos-SO-UdeA/laboratorios/blob/master/lab1/teoria/parte2/ptr_arrays.ipynb
-matrices&ptr.ipynb: https://github.com/repos-SO-UdeA/laboratorios/blob/master/lab1/teoria/parte3/matrices%26ptr.ipynb
-Taller resuelto: https://github.com/repos-SO-UdeA/lab3/tree/master/talleres/parte_teorica1 
-https://github.com/repos-SO-UdeA/lab3/tree/master/talleres/ejercicios_resueltos
+## Actividades previas al laborario ##
 
-Ejercicios: https://github.com/repos-SO-UdeA/practicas
+1. Compilar los ejemplos del Interlude: Process API. Estos se encuentran en la siguiente [URL](https://github.com/remzi-arpacidusseau/ostep-code/tree/master/cpu-api).
+2. Leer el [Interlude: Process API](http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf). A medida que se vaya avanzando en la lectura de este ejecutar los ejemplos alli explicados.
+3. Plantear una pregunta con respuesta y colocarla en el documento en google docs que estará disponible para esto.
+
+## Actividades en el laboratorio ##
+
+### Parte 1 ###
+
+A continuación se muestra material basico sobre el lenguaje C que será de utilidad para abordar los conceptos necesarios para el laboratorio:
+1. [Introducción al lenguaje C](https://colab.research.google.com/github/tigarto/2018-1/blob/master/intro_C_basico.ipynb)
+2. [Apuntadores y arreglos en C](https://colab.research.google.com/github/tigarto/2018-1/blob/master/ptr_arrays.ipynb)
+3. [Apuntadores y arreglos multidimensionales](https://colab.research.google.com/github/tigarto/2018-1/blob/master/matrices&ptr.ipynb)
+
+Como el tema es bastante para tratar en el laboratorio, se hará solo enfasis en aquellos conceptos necesarios para abordar el laboratorio. Para una mejor comprensión se pueden ver los siguientes [ejemplos resueltos](https://github.com/repos-SO-UdeA/lab3/tree/master/talleres/ejercicios_resueltos).
+
+### Parte 2 ###
+
+Llevar a cabo el desarrollo de los ejercicios del capitulo 5 cuyo enunciado se encuentra en el siguiente [enlace](https://github.com/so-udea/lab-procesos)
+
