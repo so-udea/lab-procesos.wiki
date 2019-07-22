@@ -177,7 +177,7 @@ Finalmente, a continuación se muestran los códigos asociados al padre y al hij
 
 **Código del proceso padre**: [example4_p.c](https://github.com/so-udea/lab-procesos/blob/master/codigo/example4_p.c)
 
-```
+```C
 
 #include <stdio.h>
 #include <unistd.h>
