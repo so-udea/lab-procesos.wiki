@@ -51,7 +51,7 @@ En la siguiente figura, se muestra el comportamiento de los procesos tras la lla
 
 Finalmente, a continuación se muestra el código [example2.c](https://github.com/so-udea/lab-procesos/blob/master/codigo/example2.c) asociado:
 
-```
+```C
 
 #include <stdio.h>
 #include <unistd.h>
@@ -144,20 +144,19 @@ int main (void){
        sleep(1);
        printf("%c -> i = %d\n",rol ,i);
      }
+     int pid_h_espera = wait(&estado);
+     if (pid_h_espera == 0) {
+       printf("Bien chino - status: %d\n",estado);
+       printf("Finish him: %d\n", pid_h_espera);
+     }
+     else {
+       printf("Esperando al chino - status: %d\n",estado);
+       printf("pid espera: %d\n", pid_h_espera);
+     }   
+     printf("\n");
    }
    // Código ejecutado por ambos (para el caso)
    printf("%c -> i = %d\n",rol ,i);
-   // Espera del padre
-   int pid_h_espera = wait(&estado);
-   if (pid_h_espera == 0) {
-     printf("Bien chino - status: %d\n",estado);
-     printf("Finish him: %d\n", pid_h_espera);
-   }
-   else {
-     printf("Esperando al chino - status: %d\n",estado);
-     printf("pid espera: %d\n", pid_h_espera);
-   }   
-   printf("\n");
    printf("Finalizando proceso %d\n", getpid());
    return 0;
 }
